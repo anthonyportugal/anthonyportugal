@@ -51,10 +51,20 @@ An open-source design system I created and maintain, built tokens-first so a sin
 
 [Playground](https://sanctuary-ds.github.io/playground/) · [Docs](https://sanctuary-ds.github.io/docs/philosophy) · [Tokens](https://github.com/sanctuary-ds/tokens) · [Web Components](https://github.com/sanctuary-ds/web-components)
 
-<br />
+<br clear="right" />
 
-#### [APsemble](https://github.com/apsemble) — Modular Software Systems for Real Businesses
-My independent software studio building focused business systems on top of Sanctuary design tokens, clean domain boundaries, and typed contracts — including **StockHub** *(sales & inventory management, in development)*.
+#### [APsemble](https://apsemble.com) — Modular Software Systems for Real Businesses
+
+<a href="https://apsemble.com"><img src="https://raw.githubusercontent.com/apsemble/.github/main/brand/apsemble-mark-transparent.png" alt="APsemble mark" width="116" align="right" /></a>
+
+My independent software studio building focused, modular business systems powered by [Sanctuary](https://github.com/sanctuary-ds) design tokens, clean domain boundaries, and typed contracts:
+
+- **StockHub** — Sales and inventory management *(in development)*.
+- **Shared architecture** — Modular systems with consistent UI theming and strict domain isolation.
+
+[apsemble.com](https://apsemble.com) · [GitHub](https://github.com/apsemble)
+
+<br clear="right" />
 
 ---
 
@@ -110,6 +120,6 @@ Agents write a meaningful share of my code; **engineering is making sure that co
 <div align="center">
 
 **Need help with a design system, frontend architecture, or technical leadership?**<br />
-**[Contact via Portfolio](https://anthonyportugal.github.io/#contact)** · **[Connect on LinkedIn](https://www.linkedin.com/in/bruceeanthonyportugalrobles/)** · **[Sanctuary](https://github.com/sanctuary-ds)** · **[APsemble](https://github.com/apsemble)**
+**[Contact via Portfolio](https://anthonyportugal.github.io/#contact)** · **[Connect on LinkedIn](https://www.linkedin.com/in/bruceeanthonyportugalrobles/)** · **[Sanctuary](https://github.com/sanctuary-ds)** · **[APsemble](https://apsemble.com)**
 
 </div>
