@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210" role="img" aria-labelledby="hero-light-title hero-light-desc">
+  <title id="hero-light-title">Anthony Portugal — Frontend Architect, Tech Lead &amp; Design Systems</title>
+  <desc id="hero-light-desc">Profile header for Anthony Portugal: design systems, clean architecture, and multiplatform products.</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f4ee"/>
+      <stop offset="100%" stop-color="#efeae0"/>
+    </linearGradient>
+    <linearGradient id="glow-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b5cab" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#9a5a08" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f7f4ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card surface -->
+  <rect width="840" height="210" rx="16" fill="url(#bg-light)"/>
+  <rect width="840" height="210" rx="16" fill="url(#glow-light)"/>
+  <rect x="0.5" y="0.5" width="839" height="209" rx="15.5" fill="none" stroke="#d6cfc2"/>
+
+  <!-- Subtle architectural grid on the right -->
+  <g transform="translate(680 35)">
+    <rect x="0" y="0" width="120" height="140" rx="12" fill="#ebe5da" stroke="#cfc7b8"/>
+    <!-- Token grid / stained-glass motif -->
+    <rect x="14" y="14" width="42" height="52" rx="6" fill="#2b5cab" fill-opacity="0.14" stroke="#2b5cab" stroke-opacity="0.5"/>
+    <rect x="64" y="14" width="42" height="24" rx="6" fill="#9a5a08" fill-opacity="0.16" stroke="#9a5a08" stroke-opacity="0.55"/>
+    <rect x="64" y="44" width="42" height="22" rx="6" fill="#176b53" fill-opacity="0.14" stroke="#176b53" stroke-opacity="0.5"/>
+    <rect x="14" y="74" width="26" height="52" rx="6" fill="#6b469c" fill-opacity="0.14" stroke="#6b469c" stroke-opacity="0.5"/>
+    <rect x="46" y="74" width="60" height="24" rx="6" fill="#f7f4ee" stroke="#cfc7b8"/>
+    <circle cx="58" cy="86" r="3.5" fill="#2b5cab"/>
+    <circle cx="70" cy="86" r="3.5" fill="#9a5a08"/>
+    <circle cx="82" cy="86" r="3.5" fill="#176b53"/>
+    <circle cx="94" cy="86" r="3.5" fill="#6b469c"/>
+    <rect x="46" y="104" width="60" height="22" rx="6" fill="#2b6e37" fill-opacity="0.14" stroke="#2b6e37" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="44" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#2b5cab">
+    FRONTEND ARCHITECT · TECH LEAD · DESIGN SYSTEMS
+  </text>
+
+  <text x="44" y="102" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6" fill="#1a1d24">
+    Anthony Portugal
+  </text>
+
+  <text x="44" y="135" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#525661">
+    Design systems, clean architecture, and multiplatform products.
+  </text>
+
+  <!-- Metadata pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="44" y="156" width="142" height="26" rx="6" fill="#f7f4ee" stroke="#cfc7b8"/>
+    <text x="115" y="173" text-anchor="middle" fill="#1a1d24">7+ yrs experience</text>
+
+    <rect x="196" y="156" width="166" height="26" rx="6" fill="#f7f4ee" stroke="#cfc7b8"/>
+    <text x="279" y="173" text-anchor="middle" fill="#9a5a08">Sanctuary DS creator</text>
+
+    <rect x="372" y="156" width="174" height="26" rx="6" fill="#f7f4ee" stroke="#cfc7b8"/>
+    <text x="459" y="173" text-anchor="middle" fill="#176b53">Peru · Remote Worldwide</text>
+  </g>
+</svg>

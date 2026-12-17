@@ -1,122 +1,115 @@
 <div align="center">
 
-# Anthony Portugal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" alt="Anthony Portugal — Frontend Architect, Tech Lead &amp; Design Systems" width="840" />
+</picture>
 
-<a href="https://anthonyportugal.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1400&color=9BC1FB&center=true&vCenter=true&width=640&lines=I+design+systems+that+teams+can+build+on.;Software+engineer+%C2%B7+Frontend+architect;Creator+of+Sanctuary%2C+a+design+system;Tokens+from+the+browser+to+the+terminal;Tech+lead+%C2%B7+Linux+%26+DX+craftsman" alt="I design systems that teams can build on. Software engineer, frontend architect, creator of Sanctuary." />
-</a>
+I help teams and businesses ship **design systems**, **resilient frontend architectures**, and **multiplatform products** — from token pipelines and component libraries to production delivery.
 
-Software engineer from Peru with 7+ years across frontend and backend.<br />
-I lead teams, build design tokens and component libraries, and ship multiplatform products.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-anthonyportugal.github.io-9bc1fb?style=for-the-badge&labelColor=0d111b&logo=astro&logoColor=eee7d9)](https://anthonyportugal.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6bcdf7?style=for-the-badge&labelColor=0d111b&logo=linkedin&logoColor=eee7d9)](https://www.linkedin.com/in/bruceeanthonyportugalrobles/)
-[![Sanctuary](https://img.shields.io/badge/Sanctuary-Design_system-f6af57?style=for-the-badge&labelColor=0d111b&logo=github&logoColor=eee7d9)](https://github.com/sanctuary-ds)
+[![Work with me](https://img.shields.io/badge/Work_with_me-Contact-74d5b8?style=for-the-badge&labelColor=0f1217&logo=minutemailer&logoColor=eee7d9)](https://anthonyportugal.github.io/#contact) [![Portfolio](https://img.shields.io/badge/Portfolio-anthonyportugal.github.io-9bc1fb?style=for-the-badge&labelColor=0f1217&logo=astro&logoColor=eee7d9)](https://anthonyportugal.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6bcdf7?style=for-the-badge&labelColor=0f1217&logo=linkedin&logoColor=eee7d9)](https://www.linkedin.com/in/bruceeanthonyportugalrobles/) [![Sanctuary](https://img.shields.io/badge/Sanctuary-Design_System-f6af57?style=for-the-badge&labelColor=0f1217&logo=github&logoColor=eee7d9)](https://github.com/sanctuary-ds)
 
 </div>
 
 ---
 
-### ⛪ Featured · Sanctuary
+### How I Help Teams & Businesses
 
-<a href="https://sanctuary-ds.github.io/playground/"><img src="https://raw.githubusercontent.com/sanctuary-ds/.github/main/brand/rose-spectrum-transparent.png" alt="The Sanctuary rose window" width="132" align="right" /></a>
-
-**[Sanctuary](https://github.com/sanctuary-ds)** is a design system of stone, glass and light that I created and maintain. It ships as design tokens first, so one source of color can theme web interfaces today and, through ports, the apps and tools around them. My [personal website](https://anthonyportugal.github.io/) is built with it.
-
-- **Four flavors**, the hours of the day: Lauds, Vespers, Compline and Matins.
-- **Twelve pigments** as accents, each re-toned per flavor and checked for WCAG AA contrast.
-- **Three glazings** for how an accent sits on a surface: pot-metal, flashed and grisaille.
-- **OKLCH** color and **DTCG** tokens: one palette, built to be ported to any app, from editors and terminals to window managers.
-
-[Playground](https://sanctuary-ds.github.io/playground/) · [Docs](https://sanctuary-ds.github.io/docs/philosophy) · [`@sanctuary-ds/tokens` on npm](https://www.npmjs.com/package/@sanctuary-ds/tokens) · [Source](https://github.com/sanctuary-ds/tokens)
+| Area | What I deliver |
+| :--- | :--- |
+| **Design Systems & UI Architecture** | Multi-tier design tokens (`OKLCH`, `DTCG`), Figma-to-code governance, Storybook / WidgetBook, Compound Components, framework-agnostic `Lit` Web Components, and automated `WCAG AA` contrast tooling. |
+| **Frontend & Multiplatform Engineering** | Scalable web, mobile, and desktop apps (`TypeScript`, `Vue/Nuxt`, `React`, `Svelte`, `Astro`, `Flutter`, `Tauri`) structured with Clean Architecture and SOLID boundaries. |
+| **Technical Leadership & DX** | Team leadership, multiplatform migrations, CI/CD & SemVer release automation, onboarding, and spec-driven AI engineering workflows built for production quality. |
 
 ---
 
-### 🏛️ Focus
+### Selected Outcomes
 
-- **Design systems & tokens:** core, semantic and component tokens that keep design and code in the same language, with typed component APIs and predictable releases.
-- **Frontend architecture:** Clean Architecture boundaries and SOLID, so domain logic outlives the framework of the year.
-- **Technical leadership:** leading product teams through multiplatform migrations, interviews and onboarding.
-- **Linux & developer experience:** reproducible workstations, shell automation and CI/CD pipelines that let a team ship without friction.
+| Outcome | Initiative |
+| :--- | :--- |
+| **`+40%` frontend velocity** | Unified design system and reusable component primitives across product teams |
+| **`−30%` technical debt** | Clean Architecture refactoring and strict domain/UI boundaries |
+| **`−50%` build times · `−30%` memory** | Migration from legacy bundlers/Vue 2 modules to Vite and modern ECMAScript |
+| **`−80%` manual deployments** | Automated GitLab CI/CD release pipelines |
+| **`5` platforms · `1` codebase** | Multiplatform Flutter delivery (Android, iOS, Windows, Linux, macOS) leading ~7 engineers |
 
-Current role and full history: [anthonyportugal.github.io/#experience](https://anthonyportugal.github.io/#experience)
-
----
-
-### 📊 Production Impact
-
-<div align="center">
-
-| | |
-| :---: | :---: |
-| ![−30% technical debt](https://img.shields.io/badge/−30%25-technical_debt-8cd584?style=for-the-badge&labelColor=0d111b)<br /><sub>Clean Architecture + SOLID</sub> | ![−80% manual deployments](https://img.shields.io/badge/−80%25-manual_deployments-9bc1fb?style=for-the-badge&labelColor=0d111b)<br /><sub>GitLab CI/CD automation</sub> |
-| ![+40% frontend velocity](https://img.shields.io/badge/+40%25-frontend_velocity-d2abfb?style=for-the-badge&labelColor=0d111b)<br /><sub>Unified design system</sub> | ![−50% build time](https://img.shields.io/badge/−50%25-build_time-f6af57?style=for-the-badge&labelColor=0d111b)<br /><sub>Migration to Vite</sub> |
-| ![5 platforms](https://img.shields.io/badge/5_platforms-one_codebase-74d5b8?style=for-the-badge&labelColor=0d111b)<br /><sub>Flutter: Android, iOS, Windows, Linux, macOS</sub> | ![~7 engineers led](https://img.shields.io/badge/~7_engineers-led-fca1b8?style=for-the-badge&labelColor=0d111b)<br /><sub>Tech lead, multiplatform team</sub> |
-
-</div>
+> Full career history and case context: [anthonyportugal.github.io/#experience](https://anthonyportugal.github.io/#experience)
 
 ---
 
-### 🐧 Workstation as Code
+### Featured Work
 
-**[dotfiles](https://github.com/anthonyportugal/dotfiles)** is my Arch Linux environment in one modular monorepo. Shell, tools, desktop, window managers and system settings are layers you choose, all driven by a single `dotfiles` command.
+<a href="https://sanctuary-ds.github.io/playground/"><img src="https://raw.githubusercontent.com/sanctuary-ds/.github/main/brand/rose-spectrum-transparent.png" alt="The Sanctuary rose window" width="124" align="right" /></a>
 
-<div align="center">
-  <a href="https://github.com/anthonyportugal/dotfiles/tree/main/layers/wm/mangowm">
-    <img src="https://raw.githubusercontent.com/anthonyportugal/dotfiles-mangowm/main/assets/screenshot.webp" alt="MangoWM desktop with terminal, file manager and Lazygit over a Catppuccin Mocha wallpaper" width="85%" />
-  </a>
-</div>
+#### [Sanctuary](https://github.com/sanctuary-ds) — Design System of Stone, Glass & Light
+An open-source design system I created and maintain, built tokens-first so a single source of truth themes web apps, component libraries, and developer environments. Powers [my personal website](https://anthonyportugal.github.io/) and client interfaces.
 
-- **Layers, not repositories:** choosing a window manager brings the desktop, CLI tools and core it requires.
-- **Fail-closed privacy:** base, private and local tiers keep work identities, signing keys and secrets out of the public repository.
-- **Safe lifecycle:** `curl` bootstrap, then `sync`, `update` and `doctor`, with CI on every pull request.
+- **4 flavors** (*Lauds, Vespers, Compline, Matins*) + **12 pigments** re-toned per flavor and verified for WCAG AA contrast.
+- **3 surface glazings** (*pot-metal, flashed, grisaille*) built on **OKLCH** color and **DTCG** tokens.
+- Framework-agnostic [`@sanctuary-ds/tokens`](https://www.npmjs.com/package/@sanctuary-ds/tokens) and Lit 3 [`web-components`](https://github.com/sanctuary-ds/web-components).
 
-| Layer | What it is | Stack |
-| :--- | :--- | :--- |
-| [**wm/mangowm**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/wm/mangowm) | **Daily driver.** Wayland session, featured in the [official MangoWM showcase](https://mangowm.github.io/showcase/). | `Wayland` `Waybar` `Fuzzel` |
-| [**wm/bspwm**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/wm/bspwm) | *Classic alternative.* X11 session sharing the same theme engine. | `X11` `Polybar` `Rofi` `Picom` |
-| [**core**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/core) · [**cli**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/cli) | Zsh, fail-closed Git and the everyday terminal tools. | `Zsh` `Starship` `Yazi` `Lazygit` |
-| [**desktop**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/desktop) | Terminals, GTK preferences and the theme engine: Catppuccin Mocha with 14 accents. | `Foot` `Alacritty` `GTK` |
-| [**system**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/system) | Opt-in system layer: display manager, boot theming and encrypted DNS. | `Ly` `Limine` `DNS-over-TLS` |
-| [**walls**](https://github.com/anthonyportugal/walls) | Wallpaper collection in its own repository, added with `dotfiles add walls` at a pinned commit. | `WebP` `swaybg` `feh` |
+[Playground](https://sanctuary-ds.github.io/playground/) · [Docs](https://sanctuary-ds.github.io/docs/philosophy) · [Tokens](https://github.com/sanctuary-ds/tokens) · [Web Components](https://github.com/sanctuary-ds/web-components)
+
+<br />
+
+#### [APsemble](https://github.com/apsemble) — Modular Software Systems for Real Businesses
+My independent software studio building focused business systems on top of Sanctuary design tokens, clean domain boundaries, and typed contracts — including **StockHub** *(sales & inventory management, in development)*.
+
+---
+
+### Engineering Standards & AI Workflow
+
+Agents write a meaningful share of my code; **engineering is making sure that code deserves to ship.**
+
+- **Spec before prompt:** every feature starts from written acceptance criteria and an explicit verification command.
+- **Independent review:** risky changes go through separate reviewer checks against the frozen diff — the author never approves its own work.
+- **Human ownership:** I verify behavior in the target runtime, sign commits, and own every architectural decision.
+
+---
+
+### Core Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend & Design Systems** | <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,svelte,astro,angular,lit,flutter,dart,tauri,figma,vite,tailwind&perline=14" alt="TypeScript, Vue, Nuxt, React, Svelte, Astro, Angular, Lit, Flutter, Dart, Tauri, Figma, Vite, Tailwind" /> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=go,nodejs,nestjs,express,graphql,postgres,sqlite&perline=7" alt="Go, Node.js, NestJS, Express, GraphQL, PostgreSQL, SQLite" /> |
+| **Platform, CI/CD & Linux** | <img src="https://skillicons.dev/icons?i=docker,aws,cloudflare,gitlab,githubactions,sentry,linux,arch,bash&perline=9" alt="Docker, AWS, Cloudflare, GitLab, GitHub Actions, Sentry, Linux, Arch Linux, Bash" /> |
+
+---
+
+### Workstation as Code
+
+**[dotfiles](https://github.com/anthonyportugal/dotfiles)** is my modular Arch Linux environment managed through a single CLI (`sync`, `update`, `doctor`, CI on every PR), with fail-closed separation between public, private, and local tiers. Its Wayland session is featured in the [official MangoWM showcase](https://mangowm.github.io/showcase/).
 
 <details>
-  <summary>🖼️ <strong>See the wallpaper collection</strong></summary>
+  <summary><strong>Explore architecture, desktop preview &amp; layers</strong></summary>
   <br />
 
-| | |
-| :---: | :---: |
-| <img src="https://raw.githubusercontent.com/anthonyportugal/walls/main/wallpapers/w-001.webp" alt="Castle under a crescent moon" width="380" /> | <img src="https://raw.githubusercontent.com/anthonyportugal/walls/main/wallpapers/w-002.webp" alt="Coral flowers on dark foliage" width="380" /> |
-| <img src="https://raw.githubusercontent.com/anthonyportugal/walls/main/wallpapers/w-003.webp" alt="Pink flowers on indigo foliage" width="380" /> | <img src="https://raw.githubusercontent.com/anthonyportugal/walls/main/wallpapers/w-004.webp" alt="Tree dissolving into particles at sunset" width="380" /> |
+  <div align="center">
+    <a href="https://github.com/anthonyportugal/dotfiles/tree/main/layers/wm/mangowm">
+      <img src="https://raw.githubusercontent.com/anthonyportugal/dotfiles-mangowm/main/assets/screenshot.webp" alt="MangoWM desktop with terminal, file manager and Lazygit over a Catppuccin Mocha wallpaper" width="85%" />
+    </a>
+  </div>
+
+  <br />
+
+  | Layer | What it is | Stack |
+  | :--- | :--- | :--- |
+  | [**wm/mangowm**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/wm/mangowm) | **Daily driver.** Wayland session featured in the MangoWM showcase. | `Wayland` `Waybar` `Fuzzel` |
+  | [**wm/bspwm**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/wm/bspwm) | *Classic alternative.* X11 session sharing the same theme engine. | `X11` `Polybar` `Rofi` `Picom` |
+  | [**core**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/core) · [**cli**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/cli) | Zsh, fail-closed Git, and everyday terminal workflows. | `Zsh` `Starship` `Yazi` `Lazygit` |
+  | [**desktop**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/desktop) | Terminals, GTK settings, and Catppuccin Mocha theme engine (14 accents). | `Foot` `Alacritty` `GTK` |
+  | [**system**](https://github.com/anthonyportugal/dotfiles/tree/main/layers/system) | Opt-in display manager, boot theming, and encrypted DNS. | `Ly` `Limine` `DNS-over-TLS` |
+  | [**walls**](https://github.com/anthonyportugal/walls) | Curated wallpaper collection pinned via `dotfiles add walls`. | `WebP` `swaybg` `feh` |
 
 </details>
 
 ---
 
-### 🤖 How I Work with AI Agents
-
-Agents write a large share of my code. Engineering is making sure that code deserves to ship.
-
-- **Spec before prompt:** every task starts from a written spec with acceptance criteria and the check that proves them.
-- **The author never approves its own work:** risky changes go to independent reviewer agents that only see the frozen diff.
-- **I own what ships:** I verify the result where it runs, sign the commits and decide when to push.
-
----
-
-### 🛠️ Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxtjs,react,angular,astro,vite,tailwind,flutter,dart&perline=11" alt="Frontend and mobile" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,graphql,mysql,docker,aws,gitlab,githubactions,linux,arch,bash,python,go&perline=14" alt="Backend, infrastructure and tooling" />
-</p>
-
----
-
 <div align="center">
 
-Design systems, frontend architecture or Linux tooling? Let's talk at<br />
-**[anthonyportugal.github.io](https://anthonyportugal.github.io/#contact)** · **[LinkedIn](https://www.linkedin.com/in/bruceeanthonyportugalrobles/)**
+**Need help with a design system, frontend architecture, or technical leadership?**<br />
+**[Contact via Portfolio](https://anthonyportugal.github.io/#contact)** · **[Connect on LinkedIn](https://www.linkedin.com/in/bruceeanthonyportugalrobles/)** · **[Sanctuary](https://github.com/sanctuary-ds)** · **[APsemble](https://github.com/apsemble)**
 
 </div>
